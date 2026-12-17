@@ -1,8 +1,8 @@
-# Hi there, I'm กิติพัฒน์ ทองพุ่ม 
+# Hi there, I'm Kittiphat Thongphum (กิติพัฒน์ ทองพุ่ม)
 
 **Developer | DevOps Learner**
 
-สวัสดีครับ ผมชื่อ กิติพัฒน์ ทองพุ่ม สนใจพัฒนาเว็บแอปพลิเคชันและเรียนรู้ DevOps, CI/CD และระบบคลาวด์
+สวัสดีครับ ผมชื่อ Kittiphat Thongphum (กิติพัฒน์ ทองพุ่ม) สนใจพัฒนาเว็บแอปพลิเคชันและเรียนรู้ DevOps, CI/CD และระบบคลาวด์
 
 ## 🛠️ Programming Languages
 
